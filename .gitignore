@@ -1,0 +1,26 @@
+# Local datasets and downloaded archives
+flower_photos/
+other_cifar100/
+sixth_flower_lotus/
+sixth_raw/
+*.tgz
+*.tar.gz
+*.zip
+
+# Python cache and Jupyter checkpoints
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Gradio temporary logs and cache
+flagged/
+.gradio/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
