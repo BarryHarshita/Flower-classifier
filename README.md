@@ -25,9 +25,7 @@ The trained Flower Classification model is hosted on Google Drive
 because of its large file size.
 
 Download here:
-
 https://drive.google.com/file/d/1BjQ5MAKAg8vFpGmouKNP9B-tMBGboBHT/view?usp=drive_link
-
 After downloading, place the model in the root project folder.
 
 ## Run the Application
